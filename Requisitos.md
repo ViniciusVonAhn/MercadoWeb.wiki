@@ -1,4 +1,8 @@
-## *Requisitos Funcionais:*
+# **Trabalho – Algoritmos e Programação III**
+
+***
+
+### *Requisitos Funcionais:*
 
 - #### Cadastro, pesquisa de Usuários
 - #### Cadastro, pesquisa de Produtos
@@ -8,7 +12,7 @@
 - #### Relatórios.
 
 
-## *Requisitos Não Funcionais:*
+### *Requisitos Não Funcionais:*
 - #### Layout objetivo
 - #### Upgrades Possíveis: Usuário de Acesso Restrito ao aplicativo
 - #### Adição de Imagens: O nome da Imagem adicionada deve ser igual ao Código de Barra
