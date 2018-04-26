@@ -1,1 +1,1 @@
-![Diagrama ER](https://i.imgur.com/WSfiTHn.jpg)
+![Diagrama ER](https://i.imgur.com/5qkn8fG.png)
